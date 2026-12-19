@@ -51,8 +51,8 @@ You can check your adapter's version in the app: **Settings → Send report → 
 
 ### With Google Play (recommended)
 **Use the Google account of the device you'll install on.** Installing on the head unit? Then join the group and tap "Become a tester" with **the account the head unit's Play Store uses** (open Play Store on the head unit and tap the profile picture to see it). If you opt in on your phone with a different account, the beta won't show up on the head unit.
-1. **Join the testers group:** <https://groups.google.com/g/hybrid-energy-monitor-testers> → **"Ask to join group"**. Places are limited; we approve requests by hand, usually within a day.
-2. When you're approved, open the **beta link**: <https://play.google.com/apps/testing/com.hybridflow.monitor> and tap **"Become a tester"**.
+1. **Join the testers group:** <https://groups.google.com/g/hybrid-energy-monitor-testers> → **"Join group"**. You're in right away, no approval needed.
+2. Open the **beta link**: <https://play.google.com/apps/testing/com.hybridflow.monitor> and tap **"Become a tester"**.
 3. Tap **"Download it on Google Play"** and install. Updates arrive automatically through the Play Store.
 4. **Please stay in the beta for at least 14 days.** Google requires this before the app can be published for everyone.
 
@@ -79,6 +79,7 @@ Please try what you can. Every report helps, even "everything works".
 - [ ] Does the badge match what the car does? EV MODE when driving electric, ENGINE + BATTERY when accelerating, REGENERATING when braking, CHARGING at standstill with the engine running.
 - [ ] Do the arrows point the right way? Is the right car picture shown for your model?
 - [ ] Do speed, rpm, battery kW and charge % make sense?
+- [ ] New in v1.21: do the **outside temperature** (compare it with the car's display) and the **12 V** battery voltage (usually about 13–14.5 V in READY) make sense? If your car doesn't report one of them, its box isn't shown. Please tell us which model.
 
 **Engine page**
 - [ ] rpm, coolant and intake temperature, accelerator pedal, fuel use.
