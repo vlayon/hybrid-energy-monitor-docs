@@ -8,7 +8,7 @@ Thank you for helping test **Hybrid Energy Monitor**!
 
 The app shows the live **energy flow** of a Toyota hybrid on an Android head unit: when the engine drives the wheels, when the battery helps, when the car charges or regenerates. It also has pages with engine and battery data: temperatures, voltages and fuel use. The data comes from the car's OBD2 port through a small Bluetooth adapter.
 
-During the beta, **all features are unlocked**. After the beta, every tester gets the Pro version for free as a thank-you.
+**Free version:** the Energy Flow page, for all car models. **Pro** (a one-time purchase on Google Play) adds the Engine and Battery pages, trip statistics, automatic start and the Custom profile. Every beta tester gets Pro for free as a thank-you.
 
 > Hybrid Energy Monitor is not affiliated with or endorsed by Toyota Motor Corporation. Toyota and the model names are trademarks of their owners.
 
@@ -81,10 +81,10 @@ Please try what you can. Every report helps, even "everything works".
 - [ ] Do speed, rpm, battery kW and charge % make sense?
 - [ ] New in v1.21: do the **outside temperature** (compare it with the car's display) and the **12 V** battery voltage (usually about 13–14.5 V in READY) make sense? If your car doesn't report one of them, its box isn't shown. Please tell us which model.
 
-**Engine page**
+**Engine page (Pro)**
 - [ ] rpm, coolant and intake temperature, accelerator pedal, fuel use.
 
-**Battery page**
+**Battery page (Pro)**
 - [ ] Battery % (compare it with the car's own display if it has one), current, pack voltage, battery temperature.
 
 **Display**
@@ -110,7 +110,9 @@ A report from the app is the most useful, because it includes the technical data
 4. Email the file to **support.hybridflow@gmail.com**, with your car model in the subject.
 
 ### Option B – share it directly (if your head unit supports it)
-In **Settings → Send report**, tap **Share via app** instead. If the head unit has an email app (or Telegram, WhatsApp…), it opens with the report attached and **support.hybridflow@gmail.com** already filled in. If nothing opens or sending fails, use Option A; it always works.
+In **Settings → Send report**, tap **Send with Gmail**. A new message opens with the report attached and the address filled in; just tap Send. If Gmail is missing, the app offers to open it in the Play Store.
+
+For other apps, tap **Share via app**. If the head unit has another email app (or Telegram, WhatsApp…), it opens with the report attached and **support.hybridflow@gmail.com** already filled in. If nothing opens or sending fails, use Option A; it always works.
 
 Each report has an ID like **R-7F3K**. Mention it if you also write to us by email.
 
@@ -121,7 +123,15 @@ Each report has an ID like **R-7F3K**. Mention it if you also write to us by ema
 
 ---
 
-## 6. Known issues
+## 6. Pro
+- **Buy:** tap **Unlock Pro** on the Engine or Battery page, or in Settings. Google Play shows the price and handles the payment. It's a one-time purchase, not a subscription.
+- **Code (testers):** open the Play Store → profile picture → **Payments & subscriptions → Redeem code**, with the account the head unit's Play Store uses. Then open the app again.
+- **Pro is not active?** Check that the Play Store uses the same Google account as the purchase and that the device is online, then tap **Settings → Restore purchase**. After that, Pro also works without internet.
+- **Start automatically:** switch it on in Settings. On Android 10 and newer, tap **Allow** and switch on **"Display over other apps"** for Hybrid Energy Monitor. Not every head unit tells apps that the car was switched on. If it doesn't work, look for an auto-start option in the head unit's own settings.
+
+---
+
+## 7. Known issues
 - **Bluetooth drops:** if a phone streams music over the head unit's Bluetooth at the same time, the connection to the adapter can drop now and then. The app reconnects by itself within a few seconds.
 - **Small icon:** some head-unit launchers draw all downloaded apps on a coloured plate, so the icon looks small. That's the launcher's style, not the app.
 - **Grey values with "(last)":** with the ignition off, the car doesn't answer, so the app shows the last known battery % in grey.
