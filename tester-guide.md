@@ -125,7 +125,7 @@ Each report has an ID like **R-7F3K**. Mention it if you also write to us by ema
 
 ## 6. Pro
 - **Buy:** tap **Unlock Pro** on the Engine or Battery page, or in Settings. Google Play shows the price and handles the payment. It's a one-time purchase, not a subscription.
-- **Code (testers):** open the Play Store → profile picture → **Payments & subscriptions → Redeem code**, with the account the head unit's Play Store uses. Then open the app again.
+- **Code (testers):** tap **I have a code** next to "Restore purchase", or open https://play.google.com/redeem on any phone or computer, and enter the code there. Use the account the head unit's Play Store uses. Then open the app again.
 - **Pro is not active?** Check that the Play Store uses the same Google account as the purchase and that the device is online, then tap **Settings → Restore purchase**. After that, Pro also works without internet.
 - **Start automatically:** switch it on in Settings. On Android 10 and newer, tap **Allow** and switch on **"Display over other apps"** for Hybrid Energy Monitor. Not every head unit tells apps that the car was switched on. If it doesn't work, look for an auto-start option in the head unit's own settings.
 
